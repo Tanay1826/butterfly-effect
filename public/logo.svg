@@ -1,0 +1,23 @@
+<svg width="96" height="96" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wingUpper" x1="8" y1="10" x2="32" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4C95D"/>
+      <stop offset="55%" stop-color="#73A942"/>
+      <stop offset="100%" stop-color="#214E34"/>
+    </linearGradient>
+    <linearGradient id="wingLower" x1="12" y1="32" x2="30" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#83C5E8"/>
+      <stop offset="100%" stop-color="#3498DB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#FFF8E7"/>
+  <path d="M31 30C23 14 7 11 8 24C9 33 21 35 31 33Z" fill="url(#wingUpper)" stroke="#214E34" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M31 33C21 35 12 42 16 50C20 56 29 48 31 38Z" fill="url(#wingLower)" stroke="#214E34" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M33 30C41 14 57 11 56 24C55 33 43 35 33 33Z" fill="url(#wingUpper)" stroke="#214E34" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M33 33C43 35 52 42 48 50C44 56 35 48 33 38Z" fill="url(#wingLower)" stroke="#214E34" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="17" cy="23" r="3" fill="#FFF8E7" opacity="0.85"/>
+  <circle cx="47" cy="23" r="3" fill="#FFF8E7" opacity="0.85"/>
+  <rect x="30.2" y="21" width="3.6" height="23" rx="1.8" fill="#214E34"/>
+  <circle cx="32" cy="20" r="2.4" fill="#214E34"/>
+  <path d="M31 18C28 13 25 11 22 12M33 18C36 13 39 11 42 12" stroke="#214E34" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

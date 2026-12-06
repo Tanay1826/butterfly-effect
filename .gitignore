@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+*token*
+
+# Local persistent database & player data
+server/data/
+*.sqlite
+*.sqlite3
+*.db
+*.local.json
+
+# Build outputs & caches
+dist/
+build/
+.vite/
+coverage/
+.vitest/
+*.tsbuildinfo
+
+# Logs & OS temporary files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp

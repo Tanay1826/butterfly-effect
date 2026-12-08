@@ -79,10 +79,30 @@ See [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) for module boundaries and [do
    npm start
    ```
 
+## Reddit / Devvit Web App (`reddit-app/ecoripple`)
+
+The repo also includes a Devvit Web port in [`reddit-app/ecoripple`](./reddit-app/ecoripple) that runs the game inside Reddit Interactive Posts (`splash.html` inline splash screen → `game.html` expanded game view) backed by `@devvit/web/server` (Hono + Devvit Redis) and `DevvitPlatformAdapter` (no `localStorage` or external network calls).
+
+1. **Sync changes from the original game** (whenever you edit `src/` or `server/`):
+   ```bash
+   npm --prefix reddit-app/ecoripple run sync-game
+   ```
+2. **Typecheck & build the Devvit Web app**:
+   ```bash
+   npm --prefix reddit-app/ecoripple run test:types
+   npm --prefix reddit-app/ecoripple run build
+   ```
+3. **Log in & run Devvit playtest** (requires Reddit developer account):
+   ```bash
+   cd reddit-app/ecoripple
+   npx devvit login
+   npm run dev
+   ```
+
 ## Known Limitations
 
-- Live Reddit / Devvit Web integration has **not** been deployed or verified against a live Devvit runtime; the local app uses `LocalPlatformAdapter` and `LocalRedisStorage` to simulate platform identity, community context, and Redis semantics.
-- Headless browser screenshot capture was not run in this environment; UI verification was executed via Vitest + React Testing Library (`jsdom`) and live HTTP probing of the production server.
+- The Devvit Web app in `reddit-app/ecoripple` compiles and builds locally, but live Reddit playtest/deployment (`devvit login` / `devvit playtest`) must be run interactively with your Reddit account.
+- Headless browser screenshot capture was not run in this environment; UI verification for the standalone web game was executed via Vitest + React Testing Library (`jsdom`) and live HTTP probing of the production server.
 
 ## Asset Licensing
 
